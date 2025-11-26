@@ -1,0 +1,6 @@
+pygame
+smbus2
+mpu6050-raspberrypi
+RPi.GPIO
+pydub
+Flask>=2.3

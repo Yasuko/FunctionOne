@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+  <section class="panel">
+    <h2>現在のサウンドセット: <span id="current">{{ current }}</span></h2>
+
+    <div class="options">
+      <button class="option" data-choice="1">１：Ｖ１０</button>
+      <button class="option" data-choice="2">２：Ｖ８</button>
+      <button class="option" data-choice="3">３：Ｖ６</button>
+
+      <button class="option huge" data-choice="4">４：姫路市民</button>
+    </div>
+
+    <form id="fallback" method="POST" action="{{ url_for('set_sound') }}" style="display:none;">
+      <input type="hidden" name="choice" id="choice_field">
+    </form>
+
+    <div id="notice" class="notice" aria-live="polite"></div>
+  </section>
+{% endblock %}
